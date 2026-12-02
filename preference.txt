@@ -1,0 +1,652 @@
+================================================================================
+  EXPLAINROO - PREFERENCE MENU  (preference.txt)
+  Fill this in, then say:  "run"  + your topic
+  Example:  run - How DNS works
+================================================================================
+
+HOW THIS FILE WORKS
+-------------------
+1. You (the user) mark your choice with [x] or write YOUR CHOICE: ...
+2. When you say "run", the agent MUST read this file, present any
+   unanswered choices back to you in one message, and only start
+   after you confirm. It must NOT pick paid services for you.
+3. Anything you leave blank = use the DEFAULT marked with *.
+4. You can also just type free text, e.g.:
+     YOUR CHOICE: midnight theme, 9:16 TikTok, female British voice
+5. Sections marked [SEND] mean: attach / paste / give a file or URL.
+   Tell the agent the file path or URL and it will put it in assets/.
+
+Legend:  [ ] = not chosen    [x] = chosen    * = default if you skip it
+         YOUR CHOICE: ______ = write your own answer here
+
+================================================================================
+0. QUICK RUN (optional - fastest way)
+================================================================================
+If you only want the defaults, just say "run" + topic and skip everything.
+Defaults = studio theme, 16:9 (1920x1080), English, Kokoro af_heart,
+~60 seconds, built-in upbeat music, watermark ON, captions auto.
+
+[ ] QUICK RUN - use all defaults, just make the video
+YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+1. TOPIC & PROJECT BASICS
+================================================================================
+1.1  Topic / subject of the video
+     YOUR CHOICE: ____________________________________________________________
+     Example: "How DNS works", "Why the sky is blue", "My app launch"
+
+1.2  Title shown on screen / in file
+     YOUR CHOICE: ____________________________________________________________
+     (If blank, agent uses the topic as title)
+
+1.3  Project folder name (videos/<name>)
+     YOUR CHOICE: ____________________________________________________________
+     Example: how-dns-works  (agent will slugify if blank)
+
+1.4  Target length
+     [ ] * ~60 seconds (about 1 minute, narrated-explainer default)
+     [ ] 15-30 seconds (short ad / teaser)
+     [ ] 20-60 seconds (vertical Short / TikTok / Reel)
+     [ ] 30 seconds
+     [ ] 40 seconds
+     [ ] 90 seconds
+     [ ] 2 minutes
+     [ ] 3 minutes
+     [ ] 5 minutes
+     [ ] Custom: ______ seconds
+     YOUR CHOICE: ____________________________________________________________
+     Note: set in video.json as "targetSeconds": 40 etc. Voice + check
+     warn if over by more than 0.5s.
+
+1.5  Audience / tone (agent uses this for wording + look)
+     [ ] * General / educational
+     [ ] Kids / simple language
+     [ ] Beginners / non-technical
+     [ ] Technical / developers
+     [ ] Business / professional
+     [ ] Fun / entertaining
+     [ ] Serious / documentary
+     [ ] Sales / product ad (persuasive)
+     YOUR CHOICE: ____________________________________________________________
+
+1.6  Start from a built-in FORMAT (template with script + scenes ready)
+     [ ] * None - start blank (agent writes script + scenes from scratch)
+     [ ] narrated-explainer  - 16:9, paper, ~1 min: question > how it works
+                               > one number > why it matters > remember
+     [ ] product-ad          - square, studio, 15-30s: hook > product >
+                               3 benefits > offer
+     [ ] product-launch      - 16:9, studio, ~1 min: name/promise > problem
+                               > app at work > 3 features > where to get it
+     [ ] vertical-short      - vertical, midnight, 20-60s: hook in first
+                               second, bold captions, new picture every 2s
+     [ ] Install my own format from Git URL: ______________________________
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+2. VIDEO DIMENSIONS / SIZE / PLATFORM / PIXELS  (video pixel)
+================================================================================
+Pixel size is set by SIZE. You cannot pick arbitrary pixels except via
+custom WIDTHxHEIGHT. Pick a size OR a platform - they are linked.
+
+2.1  Size / dimensions (pick ONE)
+     [ ] * 16:9  = youtube  = 1920 x 1080 px  - YouTube / wide players
+     [ ] 9:16  = vertical = 1080 x 1920 px  - one file for Shorts+TikTok+Reels
+     [ ] shorts  = 1080 x 1920 px - YouTube Shorts (content 885x679)
+     [ ] tiktok  = 1080 x 1920 px - TikTok (content 745x746, no watermark in package)
+     [ ] reels   = 1080 x 1920 px - Instagram/Facebook Reels (content 896x698)
+     [ ] instagram = 1080 x 1350 px (4:5) - Instagram/Facebook feed
+     [ ] linkedin  = 1080 x 1350 px (4:5) - LinkedIn feed
+     [ ] square  = 1080 x 1080 px (1:1) - X / LinkedIn / Facebook square
+     [ ] Custom WIDTHxHEIGHT: ______ x ______  (e.g. 1280x720, 1080x1080)
+     YOUR CHOICE: ____________________________________________________________
+
+2.2  Platform it is FOR (agent checks captions, watermark, safe area)
+     [ ] * YouTube (16:9)
+     [ ] YouTube Shorts
+     [ ] TikTok
+     [ ] Instagram Reels
+     [ ] Instagram Feed
+     [ ] LinkedIn
+     [ ] X / Twitter
+     [ ] Facebook
+     [ ] Website / web player (iframe)
+     [ ] Everywhere / all sizes (one project, several sizes)
+     YOUR CHOICE: ____________________________________________________________
+
+2.3  One project, several sizes? (optional)
+     [ ] * No - one size only
+     [ ] Yes - also make: __________________ (e.g. shorts + youtube)
+     YOUR CHOICE: ____________________________________________________________
+
+2.4  Pace / speed of whole video (0.7 to 1.6, 1.0 = normal)
+     [ ] * 1.0 (normal)
+     [ ] 0.8 (slow, calm)
+     [ ] 0.9
+     [ ] 1.1 (a bit fast)
+     [ ] 1.2 (fast)
+     [ ] 1.4 (very fast, shorts style)
+     [ ] Custom: ______
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+3. THEME / LOOK / BACKGROUND / COLORS / FONTS
+================================================================================
+3.1  Theme / Look (pick ONE - this sets background, colors, transition, music)
+     [ ] * studio    - white cards on soft light bg, color band on card,
+                       fade transition, upbeat music (default on init)
+     [ ] paper     - marker drawings on warm paper, brush transition, warm music
+     [ ] clean     - flat cards with soft shadows, slide transition, upbeat music
+     [ ] chalk     - chalk on green board, brush transition, calm music
+     [ ] blueprint - white drawings on blueprint blue, wipe transition, tech music
+     [ ] midnight  - dark background with glowing colors, zoom transition, tech music
+     [ ] editorial - serif headlines + fine lines on warm paper (magazine),
+                       fade transition, calm music
+     [ ] Custom look file: __________________ (JSON, extends a built-in look)
+     YOUR CHOICE: ____________________________________________________________
+
+3.2  Background texture (inside the look - pick ONE if customizing)
+     [ ] * Keep look's own texture
+     [ ] paper  - paper grain
+     [ ] dots   - dot grid
+     [ ] chalk  - board smudges
+     [ ] grid   - drafting lines
+     [ ] glow   - two glows
+     [ ] studio - soft light from top-left
+     [ ] plain  - one flat color, no texture
+     YOUR CHOICE: ____________________________________________________________
+
+3.3  Background color (bg) - hex code, only if custom look
+     [ ] * Keep look's bg
+     YOUR CHOICE: bg = #________  (e.g. #fbfaf7, #0f172a for dark)
+     Dark background?  [ ] Yes, set "dark": true   [ ] No
+
+3.4  Text / ink colors
+     [ ] * Keep look's ink / muted
+     YOUR CHOICE: ink = #________   muted = #________
+
+3.5  Accent color (the main highlight color - pick ONE)
+     [ ] * Keep look's accent
+     [ ] red     [ ] orange  [ ] yellow  [ ] green  [ ] teal
+     [ ] blue    [ ] purple  [ ] pink    [ ] gray    [ ] ink
+     [ ] Custom hex: #________
+     YOUR CHOICE: ____________________________________________________________
+
+3.6  Card / surface color
+     [ ] * Keep look's surface
+     YOUR CHOICE: surface = #________
+
+3.7  Fonts (roles: display = headlines, body = normal text,
+             hand = handwritten, mono = code)
+     [ ] * Keep look's fonts
+     [ ] Custom - display: __________  body: __________  hand: __________
+                mono: __________
+     YOUR CHOICE: ____________________________________________________________
+
+3.8  Transition between scenes (how scenes change)
+     [ ] * Keep look's transition
+     [ ] fade   [ ] slide   [ ] brush   [ ] wipe   [ ] zoom
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+4. LANGUAGE
+================================================================================
+Only these codes work. German ONLY works with paid voice or your recording
+(Kokoro has no German voice).
+
+     [ ] * en    - English (Kokoro needs nothing extra)
+     [ ] es    - Spanish (Kokoro needs espeak-ng)
+     [ ] fr    - French (Kokoro needs espeak-ng)
+     [ ] it    - Italian (Kokoro needs espeak-ng)
+     [ ] pt-br - Brazilian Portuguese (Kokoro needs espeak-ng)
+     [ ] hi    - Hindi (Kokoro needs espeak-ng)
+     [ ] ja    - Japanese (Kokoro needs Python 3 + misaki)
+     [ ] zh    - Mandarin Chinese (Kokoro needs Python 3 + misaki)
+     [ ] de    - German (PAID VOICE OR RECORDING ONLY - no Kokoro)
+     [ ] Multiple languages in one video: ______________________________
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+5. VOICE TYPE  (who reads the narration)
+================================================================================
+5.1  Voice provider (pick ONE)
+     [ ] * Kokoro - FREE, runs on this computer, no key, no data leaves
+     [ ] ElevenLabs - PAID, needs key (connect elevenlabs), per character
+     [ ] Cartesia (Sonic) - PAID, needs key (connect cartesia), per character
+     [ ] My own recording - FREE, I read it myself (see Section 7)
+     YOUR CHOICE: ____________________________________________________________
+
+5.2  Kokoro voice (free) - pick ONE id. Run `explainroo voices` for full list.
+     English - American female:
+       [ ] * af_heart (default)  [ ] af_bella  [ ] af_nicole  [ ] af_aoede
+       [ ] af_kore   [ ] af_sarah  [ ] af_nova   [ ] af_sky  [ ] af_alloy
+       [ ] af_jessica [ ] af_river
+     English - American male:
+       [ ] am_michael [ ] am_fenrir [ ] am_puck [ ] am_echo [ ] am_eric
+       [ ] am_liam [ ] am_onyx [ ] am_adam [ ] am_santa
+     English - British female:
+       [ ] bf_emma [ ] bf_isabella [ ] bf_alice [ ] bf_lily
+     English - British male:
+       [ ] bm_george [ ] bm_fable [ ] bm_lewis [ ] bm_daniel
+     Other languages (voice must match Section 4 language):
+       [ ] es: ef_dora (F, default) / em_alex (M) / em_santa (M)
+       [ ] fr: ff_siwis (F, default)
+       [ ] it: if_sara (F, default) / im_nicola (M)
+       [ ] pt-br: pf_dora (F, default) / pm_alex (M) / pm_santa (M)
+       [ ] hi: hf_alpha (F, default) / hf_beta (F) / hm_omega (M) / hm_psi (M)
+       [ ] ja: jf_alpha (F, default) / jf_gongitsune / jf_nezumi /
+               jf_tebukuro / jm_kumo (M)
+       [ ] zh: zf_xiaobei (F, default) / zf_xiaoni / zf_xiaoxiao / zf_xiaoyi /
+               zm_yunjian (M) / zm_yunxi / zm_yunxia / zm_yunyang
+     YOUR CHOICE: voice id = ________________________________________________
+
+5.3  Paid voice (only if you picked ElevenLabs or Cartesia above)
+     [ ] I have a key already   [ ] I need to connect one (agent runs connect)
+     ElevenLabs voice id: __________________________________________________
+     ElevenLabs model: [ ] * eleven_multilingual_v2   [ ] Custom: __________
+     Cartesia voice id: _____________________________________________________
+     Cartesia model: [ ] * sonic-3.6   [ ] Custom: __________________________
+     Voice speed (ElevenLabs 0.7-1.2 / Cartesia 0.6-1.5, times pace):
+       [ ] * 1.0   [ ] Custom: ______
+     YOUR CHOICE: ____________________________________________________________
+
+5.4  Voice style / delivery notes for the agent
+     YOUR CHOICE: ____________________________________________________________
+     Example: "warm, slow, friendly" / "energetic, fast, excited" /
+              "calm, serious, documentary"
+
+================================================================================
+6. SCRIPT / NARRATION WORDING
+================================================================================
+6.1  Script source
+     [ ] * Agent writes it from the topic (facts checked, no made-up numbers)
+     [ ] I will paste my script below / attach script.md
+     [ ] Agent writes it, I will edit after
+     YOUR CHOICE: ____________________________________________________________
+
+6.2  Paste your script here if you have one [SEND SCRIPT]:
+     ------------------------------------------------------------------------
+     (paste script text here, or write "see attached file: ______")
+     ------------------------------------------------------------------------
+
+6.3  Script style
+     [ ] * Clear, simple sentences, one idea per scene
+     [ ] Story / narrative
+     [ ] List / steps ("first... second... third...")
+     [ ] Question-and-answer
+     [ ] Funny / playful
+     [ ] Formal / professional
+     YOUR CHOICE: ____________________________________________________________
+
+6.4  Words to ALWAYS show on screen / ALWAYS say / NEVER say
+     Always show: ____________________________________________________________
+     Always say:  ____________________________________________________________
+     Never say:   ____________________________________________________________
+
+6.5  Numbers / facts / quotes to include (agent must not invent these)
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+7. SEND AUDIO  [SEND AUDIO FILES]
+================================================================================
+Use this section to send your own sound. Tell the agent the file name/path
+and it will copy it into assets/.
+
+7.1  My narration recording (instead of Kokoro/paid voice)
+     [ ] * No - use Kokoro/paid voice from Section 5
+     [ ] Yes - one file for the whole video:
+         File: __________________  (wav/mp3/m4a/aac/flac/ogg/opus)
+         e.g. assets/narration.m4a
+     [ ] Yes - one file per scene (folder):
+         Folder: __________________  (each file named <scene-id>.wav etc.)
+     Note: record in a quiet room, read script.md exactly as written.
+     YOUR CHOICE: ____________________________________________________________
+
+7.2  My background music file [SEND MUSIC]
+     [ ] * No - use built-in music (Section 12)
+     [ ] Yes - File: __________________ (wav/mp3/m4a/aac/flac/ogg/opus)
+         Volume (0-1): [ ] * 0.5   [ ] Custom: ______
+         Loop if shorter than video? [ ] * Yes loop   [ ] No, play once
+         Credit / who made it: ___________________________________________
+     YOUR CHOICE: ____________________________________________________________
+
+7.3  Sound effects on specific words [SEND SFX]
+     [ ] * No - use built-in sfx only
+     [ ] Yes - list them:
+         Word/cue: __________  File: __________________  Volume: ______
+         Word/cue: __________  File: __________________  Volume: ______
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+8. SEND VIDEO PROMPT  (AI video clips - PAID via OpenRouter)
+================================================================================
+AI clips are short real-world shots (street, food, weather, hands, mood).
+They CANNOT do readable text, diagrams, app screens, logos, or the same
+character across clips. Each clip costs money per second.
+
+8.1  Do you want AI video clips?
+     [ ] * No - drawings + images only (free)
+     [ ] Yes - make AI clips for these scenes:
+         Scene/word: __________  Prompt: _______________________________
+         Scene/word: __________  Prompt: _______________________________
+         Scene/word: __________  Prompt: _______________________________
+     YOUR CHOICE: ____________________________________________________________
+
+8.2  Clip settings
+     [ ] I have an OpenRouter key   [ ] I need to connect one
+     Clip budget cap (USD, optional): [ ] * No cap   [ ] $__________
+     Clip model: [ ] * best (default)   [ ] cheap   [ ] Custom: __________
+     Clip aspect / shape: [ ] * match video size   [ ] 16:9  [ ] 9:16  [ ] 1:1
+     Reference image to keep look consistent: ______________________________
+     YOUR CHOICE: ____________________________________________________________
+
+8.3  Paste your full video prompt(s) here [SEND VIDEO PROMPT]:
+     ------------------------------------------------------------------------
+     (paste prompt text here - describe the shot, subject, mood, camera)
+     ------------------------------------------------------------------------
+
+================================================================================
+9. SEND PICTURE TO INCLUDE  /  AI IMAGES  /  ICONS
+================================================================================
+9.1  Pictures I want to SEND / include in the video [SEND PICTURE]
+     [ ] * No - agent draws everything with code (free)
+     [ ] Yes - attach these files:
+         File 1: __________________  Show on word/scene: __________________
+         File 2: __________________  Show on word/scene: __________________
+         File 3: __________________  Show on word/scene: __________________
+         File 4: __________________  Show on word/scene: __________________
+     YOUR CHOICE: ____________________________________________________________
+
+9.2  AI images (illustrations made by AI - PAID via OpenRouter, ~7-13c each)
+     [ ] * No - no AI images
+     [ ] Yes - make AI images for these scenes:
+         Scene/word: __________  Prompt: _______________________________
+         Scene/word: __________  Prompt: _______________________________
+         Scene/word: __________  Prompt: _______________________________
+     YOUR CHOICE: ____________________________________________________________
+
+9.3  AI image settings
+     [ ] I have an OpenRouter key   [ ] I need to connect one
+     Model: [ ] * best (OpenAI GPT Image 2, follows prompt) 
+            [ ] cheap (Google Gemini 3.1 Flash, ~half price, may ignore parts)
+     Aspect: [ ] * match video (16:9 default for landscape)
+             [ ] 16:9  [ ] 9:16  [ ] 1:1  [ ] 4:3  [ ] 3:2
+     Style for ALL images: [ ] * flat, soft colors, no text
+                           [ ] Custom style: _____________________________
+                           [ ] No style (--no-style)
+     Reference image (keep same person/object look): ______________________
+     YOUR CHOICE: ____________________________________________________________
+
+9.4  Paste your image prompt(s) here [SEND IMAGE PROMPT]:
+     ------------------------------------------------------------------------
+     (paste prompt text here - keep text OUT of images, words go on screen
+      with s.text instead; agent will open every image and check it)
+     ------------------------------------------------------------------------
+
+9.5  Icons / drawings preference
+     [ ] * Agent picks icons + shapes + arrows automatically
+     [ ] Minimal - text + simple shapes only
+     [ ] Rich - icons, shapes, arrows, pointing/annotations on everything
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+10. WEBCOPY / CAPTURE A WEBSITE / RECORD A REAL APP
+================================================================================
+"Webcopy" = agent copies a live website (screenshot + colors + fonts + logo
++ exact wording) and rebuilds it inside the video. "Record" = agent films
+your real app with a moving cursor and clicks.
+
+10.1 Webcopy - capture a live site [SEND URL]
+     [ ] * No - no website capture
+     [ ] Yes - URL: ______________________________________________________
+         Page name (if multiple pages): __________________________________
+         Mobile version too? [ ] Yes (--mobile)   [ ] No
+         What to show from it: [ ] * Full page screenshot
+                               [ ] First screen only
+                               [ ] Specific section: ____________________
+     YOUR CHOICE: ____________________________________________________________
+
+10.2 Record my real app [SEND APP / URL]
+     [ ] * No - no app recording
+     [ ] Yes - App URL / how to run it: __________________________________
+         Steps to film (click here, then there...):
+           1. ____________________________________________________________
+           2. ____________________________________________________________
+           3. ____________________________________________________________
+         Show cursor? [ ] * Yes   [ ] No
+         Zoom to clicks? [ ] * Yes   [ ] No
+         Click sounds? [ ] * Yes   [ ] No
+     YOUR CHOICE: ____________________________________________________________
+
+10.3 Brand for webcopy / demo (colors + fonts from the site)
+     [ ] * Use the site's own colors/fonts/logo (from capture)
+     [ ] Use my brand instead: accent #________  fonts __________________
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+11. SCENES / LAYOUT / CAMERA / ANIMATIONS / ON-SCREEN ELEMENTS
+================================================================================
+11.1 Layout style per scene (agent picks per scene, or force one)
+     [ ] * Agent picks best per scene (number / compare / steps / hub)
+     [ ] One big number + caption
+     [ ] Comparison (two things side by side)
+     [ ] Steps in order (left-to-right, or top-to-bottom if vertical)
+     [ ] Hub + parts around it (main thing with spokes)
+     [ ] Short-video kit (hook, bold captions, new picture every 2s)
+     [ ] Custom layout: ____________________________________________________
+     YOUR CHOICE: ____________________________________________________________
+
+11.2 Camera (how the frame moves / zooms)
+     [ ] * Auto camera - opens on picture, zooms to what voice talks about,
+           pulls back at scene end, slow push-in (default)
+     [ ] Still camera - no movement at all ("camera": "still")
+     [ ] Mostly still, only zoom on key moments
+     YOUR CHOICE: ____________________________________________________________
+
+11.3 Animations - how things appear (enter) and leave (exit)
+     Enter: [ ] * Keep look's default (draw/write/pop/rise/fade/zoom...)
+            [ ] draw   [ ] write   [ ] type   [ ] words   [ ] sync
+            [ ] pop    [ ] rise   [ ] fade   [ ] zoom   [ ] drop
+            [ ] slide-left [ ] slide-right [ ] slide-up [ ] slide-down
+            [ ] none (instant)
+     Exit:  [ ] * Keep look's default
+            [ ] fade [ ] pop [ ] rise [ ] drop [ ] slide-left [ ] slide-right
+            [ ] none
+     Entrance speed (dur, seconds): [ ] * default   [ ] Custom: ______
+     YOUR CHOICE: ____________________________________________________________
+
+11.4 On-screen elements to include (tick all you want)
+     [ ] * Text / titles / subtitles / notes
+     [ ] Big numbers (count up with ticking sounds)
+     [ ] Lists (bullets: dot / dash / number / badge / check / arrow)
+     [ ] Bar charts
+     [ ] Line charts (one or several lines)
+     [ ] Pie / donut charts
+     [ ] Code blocks (with syntax highlight, line numbers, typing)
+     [ ] Terminal windows (typed commands + output)
+     [ ] Shapes + arrows + pointing / annotations / highlights
+     [ ] Icons + images + video clips (Sections 8-9)
+     [ ] Recordings of a real app (Section 10)
+     [ ] Math / formulas
+     [ ] Tables
+     [ ] Stickers / callouts
+     YOUR CHOICE: ____________________________________________________________
+
+11.5 Text style on screen
+     Font role: [ ] * body   [ ] display (big headlines)   [ ] hand   [ ] mono
+     Size: [ ] * auto (fits frame)   [ ] Small   [ ] Large   [ ] Custom: ____
+     Highlight words with *stars* in accent color? [ ] * Yes   [ ] No
+     Text animation: [ ] * rise   [ ] write   [ ] type   [ ] words   [ ] sync
+     YOUR CHOICE: ____________________________________________________________
+
+11.6 Colors per element (optional - agent uses look colors by default)
+     Main color: __________  Secondary: __________  Highlight: __________
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+12. MUSIC & SOUND EFFECTS
+================================================================================
+12.1 Background music
+     [ ] * Built-in music from the look (warm/upbeat/calm/tech)
+     [ ] Built-in but different style: [ ] warm [ ] upbeat [ ] calm [ ] tech
+     [ ] My own music file (Section 7.2)
+     [ ] No music at all
+     Volume (0-1): [ ] * 0.5   [ ] Custom: ______  (0.5 sits ~12dB under voice)
+     YOUR CHOICE: ____________________________________________________________
+
+12.2 Sound effects (sfx on entrances, numbers ticking, etc.)
+     [ ] * Built-in sfx ON
+     [ ] Built-in sfx OFF ("sfx": false)
+     [ ] Custom sounds on words (Section 7.3)
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+13. CAPTIONS / SUBTITLES / WATERMARK
+================================================================================
+13.1 Captions (words at bottom of screen)
+     [ ] * auto - vertical/4:5/square get captions, 16:9 gets none
+     [ ] normal captions on all sizes
+     [ ] bold captions (one line, shorter band, bigger content area)
+     [ ] No captions at all
+     Caption background: [ ] * keep look's   [ ] Custom: __________________
+     YOUR CHOICE: ____________________________________________________________
+
+13.2 Watermark ("explainroo.com" small in corner)
+     [ ] * ON (default)
+     [ ] OFF ("watermark": false)
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+14. QUALITY / RENDER / PIXELS / COVER / EXTRAS
+================================================================================
+14.1 Render quality / pixel sharpness
+     [ ] * Full quality (final render, with motion blur)
+     [ ] Draft only (faster, no motion blur - only if I will watch it)
+     Motion blur: [ ] * ON (film-like)   [ ] OFF ("motionBlur": false)
+     YOUR CHOICE: ____________________________________________________________
+
+14.2 Cover / thumbnail image
+     [ ] * auto - fullest frame of first scene
+     [ ] Custom frame / image: ___________________________________________
+     [ ] No cover
+     YOUR CHOICE: ____________________________________________________________
+
+14.3 Subtitles file / chapters / description
+     [ ] * Yes - make .srt subtitles + chapters + cover + description
+     [ ] No - just the MP4
+     YOUR CHOICE: ____________________________________________________________
+
+14.4 Preview before final (agent shows you frames first)
+     [ ] * Yes - show stills + sheet (contact sheet) before render
+     [ ] No - go straight to render
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+15. PUBLISHING / SHARING / POSTING
+================================================================================
+Only run these if you ask. Agent always does --dry-run first and waits
+for your "yes" before posting.
+
+15.1 What to do with the finished video
+     [ ] * Just give me the file (no posting, no link)
+     [ ] Share a link (upload to explainroo.com, sends video + title)
+     [ ] Post to YouTube (needs your Google sign-in, free)
+     [ ] Post to Buffer (needs sign-in, free plan OK)
+     [ ] Post via Blotato (PAID partner, needs key, starts paid plan)
+     [ ] Make a package for a platform (post.json + files, no posting yet)
+     [ ] Web player / iframe for my website
+     [ ] Transparent video (over camera footage in my editor)
+     YOUR CHOICE: ____________________________________________________________
+
+15.2 Post details (if posting)
+     Title: ______________________________________________________________
+     Description / text: _________________________________________________
+     Hashtags / tags: __________________________________________________
+     AI label / credits: _______________________________________________
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+16. BUDGET / PAID SERVICES / KEYS
+================================================================================
+Free = Kokoro voice, drawings, built-in music, your recordings, YouTube,
+Buffer. Paid = OpenRouter images/clips, ElevenLabs, Cartesia, Blotato.
+
+16.1 What paid services am I OK with?
+     [ ] * None - free only, do not use any paid service
+     [ ] OpenRouter images only (budget: $__________)
+     [ ] OpenRouter clips only (budget: $__________)
+     [ ] ElevenLabs voice (budget: $__________)
+     [ ] Cartesia voice (budget: $__________)
+     [ ] Blotato posting (paid partner)
+     [ ] All of the above, budget total: $__________
+     YOUR CHOICE: ____________________________________________________________
+
+16.2 Keys / sign-ins I already have
+     [ ] OpenRouter key   [ ] ElevenLabs key   [ ] Cartesia key
+     [ ] YouTube sign-in  [ ] Buffer sign-in   [ ] Blotato key
+     [ ] None yet - agent must run `connect <service>` and show me
+     YOUR CHOICE: ____________________________________________________________
+
+16.3 Special modes (only if you want one)
+     [ ] * Normal video (make from script + scenes)
+     [ ] Cut my own recording by its words (explainroo docs cut)
+     [ ] AI presenter next to product (needs presenter service key)
+     [ ] Film myself as presenter (consent + AI label rules apply)
+     [ ] Transparent video for camera footage
+     YOUR CHOICE: ____________________________________________________________
+
+================================================================================
+17. FINAL CHECKLIST - AGENT MUST DO THIS BEFORE "run"
+================================================================================
+Agent: read this whole file. If any section above is blank, present the
+missing choices to the user in ONE message (grouped, short), wait for
+answers, then run the full pipeline:
+
+  1. doctor --fetch (check Node/ffmpeg/Chrome + language extras)
+  2. init videos/<name> --theme <look> --size <size> --title "..."
+  3. Write script.md (respect Sections 1, 4, 5, 6)
+  4. voice (respect Section 5 + 7.1; fix {shown|spoken} mismatches)
+  5. Plan pictures (respect Sections 3, 9, 10, 11)
+  6. Make images/clips if agreed (Sections 8, 9 - check cost first)
+  7. Write scenes.js (respect Sections 11, 12, 13)
+  8. check - fix EVERY error + warning
+  9. still + sheet - open images, judge like a viewer
+ 10. render (+ --draft only if user will watch it)
+ 11. verify - loudness, black frames, voice clarity (last line = pass?)
+ 12. Report: where MP4/subtitles/chapters/cover are, length, verify
+     result, and what you could NOT check. Offer publishing (Section 15).
+
+Never: print a key, put a key in a script/commit/log, pick a paid
+service for the user, call a partner "the best", upload (share/publish)
+without explicit "yes", invent numbers/quotes/claims.
+
+================================================================================
+18. YOUR ANSWERS (fill this summary, or just mark [x] above)
+================================================================================
+Topic:            ____________________________________________________________
+Title:            ____________________________________________________________
+Length:           ______ sec    Size/pixels: ________________________________
+Platform:         ____________________________________________________________
+Theme/look:       ____________________________________________________________
+Background:       ____________________________________________________________
+Accent color:     ____________________________________________________________
+Language:         ______        Voice type: __________________________________
+Voice id:         ____________________________________________________________
+Music:            ____________________________________________________________
+Captions:         ____________________________________________________________
+Watermark:        ____________________________________________________________
+Send audio file:  ____________________________________________________________
+Send music file:  ____________________________________________________________
+Send picture(s):  ____________________________________________________________
+Video prompt:     ____________________________________________________________
+Image prompt:     ____________________________________________________________
+Webcopy URL:      ____________________________________________________________
+Record app URL:   ____________________________________________________________
+Publish to:       ____________________________________________________________
+Budget (paid):    $__________
+Anything else:    ____________________________________________________________
+
+================================================================================
+END OF preference.txt
+When you are done: say "run" + your topic, and the agent will take it from here.
+================================================================================
