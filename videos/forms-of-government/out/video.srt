@@ -1,0 +1,289 @@
+1
+00:00:00,350 --> 00:00:02,440
+Every country runs on a system of power.
+
+2
+00:00:02,725 --> 00:00:04,135
+In the next four minutes,
+
+3
+00:00:04,365 --> 00:00:07,795
+we will tour every major form
+of government in history,
+
+4
+00:00:08,005 --> 00:00:11,035
+from ancient kings to modern democracies.
+
+5
+00:00:11,355 --> 00:00:13,425
+Made by Abdulrahaman Kehinde.
+
+6
+00:00:15,750 --> 00:00:20,230
+A government is the system a community
+uses to make rules, enforce them,
+
+7
+00:00:20,230 --> 00:00:22,400
+and organize shared power.
+
+8
+00:00:22,650 --> 00:00:24,980
+Every form answers two questions:
+
+9
+00:00:25,350 --> 00:00:28,460
+who rules, and how much do
+they answer to the people?
+
+10
+00:00:30,883 --> 00:00:33,253
+Democracy means rule by the people.
+
+11
+00:00:33,488 --> 00:00:39,178
+In a direct democracy, citizens vote
+on every decision, like ancient Athens.
+
+12
+00:00:39,623 --> 00:00:41,593
+In a representative democracy,
+
+13
+00:00:41,823 --> 00:00:46,553
+we elect leaders who decide for
+us — the most common system today.
+
+14
+00:00:49,083 --> 00:00:52,953
+A republic puts power in elected
+representatives under a constitution —
+
+15
+00:00:53,523 --> 00:00:56,233
+the United States, France, and India.
+
+16
+00:00:56,558 --> 00:01:00,488
+Most modern states are both
+a republic and a democracy,
+
+17
+00:01:00,838 --> 00:01:02,968
+but neither always means the other.
+
+18
+00:01:05,350 --> 00:01:08,680
+Monarchy is rule by one,
+inherited by blood.
+
+19
+00:01:09,010 --> 00:01:13,420
+An absolute monarch holds real power,
+like Louis the Fourteenth of France.
+
+20
+00:01:13,860 --> 00:01:18,570
+A constitutional monarch, like the United
+Kingdom or Japan, is only a symbol.
+
+21
+00:01:20,983 --> 00:01:24,873
+A theocracy is rule by God,
+through clergy or holy law.
+
+22
+00:01:25,128 --> 00:01:28,278
+Iran answers to its
+supreme leader, a cleric.
+
+23
+00:01:28,413 --> 00:01:29,943
+The Vatican is led by the Pope.
+
+24
+00:01:32,417 --> 00:01:34,567
+Oligarchy is rule by the few —
+
+25
+00:01:34,937 --> 00:01:38,667
+a small elite of nobles,
+generals, or the very rich.
+
+26
+00:01:39,047 --> 00:01:42,457
+Rule by wealth alone has its own name:
+a plutocracy.
+
+27
+00:01:44,950 --> 00:01:49,060
+A dictatorship is power seized by one:
+no free press,
+
+28
+00:01:49,230 --> 00:01:51,520
+no real elections, no opposition.
+
+29
+00:01:51,985 --> 00:01:54,335
+Dictators rise through coups and fear.
+
+30
+00:01:54,605 --> 00:01:56,575
+A junta is one run by army officers.
+
+31
+00:01:59,910 --> 00:02:01,520
+Totalitarianism goes further:
+
+32
+00:02:01,850 --> 00:02:06,720
+the state tries to control everything —
+work, school, news, even thought.
+
+33
+00:02:07,010 --> 00:02:10,800
+Nazi Germany and Stalin's
+Soviet Union were totalitarian.
+
+34
+00:02:11,140 --> 00:02:12,630
+North Korea still is.
+
+35
+00:02:15,083 --> 00:02:17,773
+Feudalism was medieval Europe's order.
+
+36
+00:02:18,053 --> 00:02:19,143
+The king owned the land.
+
+37
+00:02:19,463 --> 00:02:20,673
+Nobles held it.
+
+38
+00:02:20,853 --> 00:02:22,243
+Knights protected it.
+
+39
+00:02:22,398 --> 00:02:23,843
+Peasants worked it.
+
+40
+00:02:23,893 --> 00:02:26,743
+Japan's samurai ran a similar ladder.
+
+41
+00:02:29,183 --> 00:02:31,233
+Communism created single-party states.
+
+42
+00:02:31,628 --> 00:02:34,918
+Marx imagined a classless world
+where workers owned everything.
+
+43
+00:02:35,248 --> 00:02:39,478
+What actually formed was one party
+controlling the economy and the state,
+
+44
+00:02:39,768 --> 00:02:41,998
+like the Soviet Union and China.
+
+45
+00:02:44,483 --> 00:02:46,793
+Some systems pick rulers
+by skill or wealth.
+
+46
+00:02:47,138 --> 00:02:49,248
+A technocracy puts engineers in charge.
+
+47
+00:02:49,653 --> 00:02:51,743
+A meritocracy promotes the most able.
+
+48
+00:02:52,003 --> 00:02:53,833
+A plutocracy hands power to money.
+
+49
+00:02:54,118 --> 00:02:56,468
+Most governments blend pieces of each.
+
+50
+00:02:58,983 --> 00:03:03,613
+And anarchism — the idea that
+society needs no state at all,
+
+51
+00:03:03,883 --> 00:03:05,633
+only voluntary cooperation.
+
+52
+00:03:06,443 --> 00:03:08,093
+It never held a nation for long,
+
+53
+00:03:08,203 --> 00:03:11,193
+but it shaped labor movements
+and protest worldwide.
+
+54
+00:03:13,917 --> 00:03:16,627
+Beyond who rules,
+there is how power is spread.
+
+55
+00:03:16,947 --> 00:03:20,037
+A federal system shares it
+between the nation and its states,
+
+56
+00:03:20,307 --> 00:03:22,517
+like the United States or Nigeria.
+
+57
+00:03:23,117 --> 00:03:25,607
+A unitary system keeps it central,
+like France.
+
+58
+00:03:26,047 --> 00:03:30,957
+A parliament fuses lawmaking with a prime
+minister; a presidency separates them.
+
+59
+00:03:33,283 --> 00:03:35,493
+Nearly two hundred countries today,
+
+60
+00:03:35,863 --> 00:03:39,213
+and most of their democracies are
+younger than your grandparents.
+
+61
+00:03:39,783 --> 00:03:42,493
+Some nations democratize,
+others slide back.
+
+62
+00:03:42,803 --> 00:03:45,193
+History shows no form lasts forever.
+
+63
+00:03:47,683 --> 00:03:51,613
+From pharaohs to parliaments,
+every system answers the same questions:
+
+64
+00:03:52,083 --> 00:03:54,213
+who rules, how, and for whom.
+
+65
+00:03:54,533 --> 00:03:56,603
+Made by Abdulrahaman Kehinde.
+
